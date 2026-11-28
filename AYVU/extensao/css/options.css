@@ -72,7 +72,7 @@ body{
         color: rgb(255, 255, 255);
     }
 
-    #velocidade {}
+  
 
     option {
         background-color: antiquewhite;
@@ -399,9 +399,6 @@ fieldset legend {
     padding: 0;
 }
 
-#velocidade {
-   
-}
 
 #ayvulito {
         border-radius: 300px;
