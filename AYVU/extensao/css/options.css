@@ -1,0 +1,420 @@
+* {
+    align-items: center;
+    font-family: sans-serif;
+    
+}
+
+body{
+    background-color: #335cce;
+}
+@media (min-width: 1440px) and (max-width: 1919px) {
+    body {
+        background-color: #335cce;
+    }
+
+    main {
+        flex-direction: column;
+        padding: 10px;
+        align-content: center;
+        margin-left: 500px;
+        margin-right: 500px;
+        margin-top: 50px;
+        background-color: #feca4a;
+        border-radius: 30px;
+        justify-content: center;
+        display: flex;
+
+    }
+
+    fieldset {
+        border: none;
+    }
+
+    h1 {
+        text-align: center;
+        color: #335cce;
+
+    }
+
+
+    legend {
+        font-weight: bold;
+        align-items: center;
+
+
+    }
+
+    fieldset legend {
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+
+    label {
+        font-size: large;
+
+        color: rgb(2, 2, 41);
+
+    }
+
+    select {
+
+        border-radius: 10px;
+        height: 32px;
+        width: 150px;
+        text-align: center;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    select:hover {
+        background-color: #335cce;
+        color: rgb(255, 255, 255);
+    }
+
+    #velocidade {}
+
+    option {
+        background-color: antiquewhite;
+        color: black;
+    }
+
+    #btnSalvar {
+
+        height: 40px;
+        width: 200px;
+        border-radius: 10px;
+        background-color: #335cce;
+        color: antiquewhite;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+    }
+
+    #btnSalvar:hover {
+        background-color: #068fdf;
+        color: black;
+    }
+
+    #ayvulito {
+        border-radius: 300px;
+        height: 360px;
+        margin-left: 209px;
+        display: flex;
+        margin-top: -360px;
+
+    }
+
+    #iconizinho {
+        height: 150px;
+        margin-left: -730px;
+    }
+}
+
+/*---------------------------------------------------------------------------------*/
+
+@media (min-width: 1920px) {
+    body {
+        background-color: #335cce;
+    }
+
+    main {
+        padding: 10px;
+        justify-content: center;
+        align-content: center;
+        margin-left: 700px;
+        margin-right: 700px;
+        margin-top: 150px;
+        background-color: #feca4a;
+        border-radius: 30px;
+
+    }
+
+    fieldset {
+        border: none;
+    }
+
+    h1 {
+        text-align: center;
+        color: #335cce;
+
+    }
+
+
+    legend {
+        font-weight: bold;
+        align-items: center;
+
+
+    }
+
+    fieldset legend {
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+
+    label {
+        font-size: large;
+        margin-left: 140px;
+        color: rgb(2, 2, 41);
+
+    }
+
+    select {
+        margin-left: 150px;
+        border-radius: 10px;
+        height: 32px;
+        width: 150px;
+        text-align: center;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    select:hover {
+        background-color: #335cce;
+        color: rgb(255, 255, 255);
+    }
+
+    #velocidade {
+        margin-left: 150px;
+    }
+
+    option {
+        background-color: antiquewhite;
+        color: black;
+    }
+
+    #btnSalvar {
+        margin-left: 130px;
+        height: 40px;
+        width: 200px;
+        border-radius: 10px;
+        background-color: #335cce;
+        color: antiquewhite;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+    }
+
+    #btnSalvar:hover {
+        background-color: #068fdf;
+        color: black;
+    }
+
+    #ayvulito {
+        display: flex;
+        border-radius: 300px;
+        height: 360px;
+        margin-left: 405px;
+        margin-top: -350px;
+
+
+    }
+
+    #iconizinho {
+        height: 150px;
+        margin-left: -600px;
+    }
+
+    #lbl_contraste {
+        margin-left: 180px;
+    }
+}
+
+/*---------------------------------------------------------------------------------------------------*/
+
+@media (min-width: 1600px) and (max-width: 1919px) {
+    body {
+        background-color: #335cce;
+    }
+
+    main {
+        padding: 10px;
+        align-content: center;
+        margin-left: 600px;
+        margin-right: 600px;
+        margin-top: 150px;
+        background-color: #feca4a;
+        border-radius: 30px;
+
+    }
+
+    fieldset {
+        border: none;
+    }
+
+    h1 {
+        text-align: center;
+        color: #335cce;
+
+    }
+
+
+    legend {
+        font-weight: bold;
+        align-items: center;
+
+
+    }
+
+    fieldset legend {
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+
+    label {
+        font-size: large;
+        margin-left: 90px;
+        color: rgb(2, 2, 41);
+
+    }
+
+    select {
+        margin-left: 90px;
+        border-radius: 10px;
+        height: 32px;
+        width: 150px;
+        text-align: center;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    select:hover {
+        background-color: #335cce;
+        color: rgb(255, 255, 255);
+    }
+
+    #velocidade {
+        margin-left: 90px;
+    }
+
+    option {
+        background-color: antiquewhite;
+        color: black;
+    }
+
+    #btnSalvar {
+        margin-left: 80px;
+        height: 40px;
+        width: 200px;
+        border-radius: 10px;
+        background-color: #335cce;
+        color: antiquewhite;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+    }
+
+    #btnSalvar:hover {
+        background-color: #068fdf;
+        color: black;
+    }
+
+    #ayvulito {
+        display: flex;
+        border-radius: 300px;
+        height: 360px;
+        margin-left: 310px;
+        margin-top: -350px;
+
+
+    }
+
+    #iconizinho {
+        height: 150px;
+        margin-left: -600px;
+    }
+
+    #lbl_contraste {
+        margin-left: 130px;
+    }
+
+
+}
+
+
+@media (min-width: 1024px) and (max-width: 1599px) {
+
+main {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 150px 250px 0;
+    background-color: #feca4a;
+    border-radius: 30px;
+}
+
+
+fieldset {
+        border: none;
+    }
+
+
+label {
+    font-weight: bold;
+    font-size: large;
+    display: block;
+    font-size: large;
+    color: rgb(2, 2, 41);
+    text-align: center;
+    margin: 10px auto;
+}
+
+select {
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+    height: 32px;
+    width: 150px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+#btnSalvar {
+    display: block;
+    margin: 20px auto;
+    height: 40px;
+    width: 200px;
+    border-radius: 10px;
+    background-color: #335cce;
+    color: antiquewhite;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+fieldset legend {
+    width: 100%;
+    text-align: center;
+    padding: 0;
+}
+
+#velocidade {
+   
+}
+
+#ayvulito {
+        border-radius: 300px;
+        height: 360px;
+        display: flex;
+        margin-top: -360px;
+
+    }
+
+
+input[type="range"] {
+    display: block;
+    margin: 10px auto;
+}
+
+} 
