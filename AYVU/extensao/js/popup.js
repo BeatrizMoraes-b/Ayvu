@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
 if (btnAbrirOpcoes) {
   btnAbrirOpcoes.addEventListener('click', (event) => {
     event.preventDefault(); 
-    window.open(''../options/options.html'', '_blank');
+    window.open('../options/options.html', '_blank');
   });
 }
 });
