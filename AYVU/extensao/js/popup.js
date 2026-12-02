@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
 if (btnAbrirOpcoes) {
   btnAbrirOpcoes.addEventListener('click', (event) => {
     event.preventDefault(); 
-    window.location.href = '../extensao/options/options.html'; 
+    window.location.href = '../options/options.html'; 
   });
 }
 });
