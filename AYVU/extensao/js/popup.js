@@ -34,4 +34,14 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
+
+  const btnAbrirOpcoes = document.getElementById('btnAbrirOpcoes');
+
+
+if (btnAbrirOpcoes) {
+  btnAbrirOpcoes.addEventListener('click', (event) => {
+    event.preventDefault(); 
+    window.location.href = '../extensao/options/options.html'; 
+  });
+}
 });
