@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download</title>
+  <link rel="stylesheet" href="css/download.css" />
+  
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="Logo da extensão Ayvu" class="logo" />
+    </a>
+
+    <nav class="nav-menu" aria-label="Navegação principal">
+      <ul class="nav-list">
+        <li class="nav-item">
+          <a href="AYVU_site/index.html" class="btn-voltar">Início</a>
+        </li>
+        <li class="nav-item">
+          <a href="#tutorial" class="nav-link">Tutorial</a>
+        </li>
+        <li class="nav-item">
+          <button id="toggle-tema" type="button" aria-pressed="false">Alto contraste</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <section class="download-hero" aria-labelledby="titulo-download">
+      <h1 id="titulo-download">Baixe a extensão Ayvu</h1>
+      <p class="descricao">
+        Instale a extensão Ayvu no seu navegador em poucos segundos e aproveite os recursos diariamente.
+      </p>
+      <a href="assets/ayvu-extensao.zip" download="ayvu-extensao.zip" class="btn-download">
+        Baixar extensão
+      </a>
+    </section>
+
+    <section id="tutorial" class="tutorial-section" aria-labelledby="titulo-tutorial">
+      <h2 id="titulo-tutorial">Como instalar e usar</h2>
+      <ol class="tutorial-passos">
+        <li>Baixe o pacote da extensão clicando no botão de download acima.</li>
+        <li>Abra a página de extensões do seu navegador e ative o modo de desenvolvedor, se necessário.</li>
+        <li>Carregue a pasta ou o arquivo da extensão Ayvu e fixe o ícone na barra superior.</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Script simples para toggle do menu mobile -->
+  <script>
+    const mobileToggle = document.getElementById('mobile-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    if (mobileToggle && navLinks) {
+      mobileToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('show');
+      });
+    }
+  </script>
+  <script>
+    const root = document.documentElement;
+    const botao = document.getElementById('toggle-tema');
+
+    const salvo = localStorage.getItem('tema');
+    const sistemaEscuro = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = salvo || (sistemaEscuro ? 'dark' : 'light');
+
+    function atualizarBotao() {
+      if (!botao) return;
+      botao.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
+    }
+    atualizarBotao();
+
+    if (botao) {
+      botao.addEventListener('click', () => {
+        const novo = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = novo;
+        localStorage.setItem('tema', novo);
+        atualizarBotao();
+      });
+    }
+  </script>
+</body>
+</html>

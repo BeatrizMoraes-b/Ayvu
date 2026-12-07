@@ -1,0 +1,254 @@
+:root {
+  --accent-yellow: #f6c043;
+  --text-dark: #0f172a;
+  --radius-pill: 999px;
+  --radius-md: 12px;
+  --transition: 0.2s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background-color: #f9fafb;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  background-color: #123db8;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+}
+
+.nav-item a {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 500;
+  position: relative;
+  padding: 0.4rem 0.2rem;
+  background-color: transparent;
+  border: none;
+  transition: var(--transition);
+}
+
+.nav-item a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent-yellow);
+  transition: width 0.25s ease;
+  border-radius: 2px;
+}
+
+.nav-item a:hover {
+  color: #ffffff;
+}
+
+.nav-item a:hover::after,
+.nav-item a.active::after {
+  width: 100%;
+}
+
+.nav-item.active a {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.nav-btn a::after {
+  display: none;
+}
+
+.main-content {
+  max-width: 840px;
+  margin: 48px auto;
+  padding: 0 24px;
+}
+
+.download-hero {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: var(--radius-md);
+  border: 1px solid #e5e7eb;
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.download-hero h1 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.descricao {
+  color: #4b5563;
+  margin-bottom: 24px;
+}
+
+.btn-download {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 12px 28px;
+  border-radius: 8px;
+  transition: var(--transition);
+}
+
+.btn-download:hover {
+  background-color: #1d4ed8;
+}
+
+.tutorial-section {
+  background-color: #ffffff;
+  padding: 32px;
+  border-radius: var(--radius-md);
+  border: 1px solid #e5e7eb;
+}
+
+.tutorial-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+.tutorial-passos {
+  padding-left: 20px;
+}
+
+.tutorial-passos li {
+  margin-bottom: 10px;
+}
+
+/* =========================================================
+   Botão de Alto Contraste
+   ========================================================= */
+#toggle-tema {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  border-radius: var(--radius-pill);
+  padding: 0.4rem 1.1rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+#toggle-tema:hover,
+#toggle-tema[aria-pressed="true"] {
+  background: var(--accent-yellow);
+  color: var(--text-dark);
+  border-color: var(--accent-yellow);
+}
+
+#toggle-tema:focus-visible {
+  outline: 3px solid var(--accent-yellow);
+  outline-offset: 3px;
+}
+
+/* =========================================================
+   Tema Escuro / Alto Contraste
+   (ativado por <html data-theme="dark">)
+   ========================================================= */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #1f2226;
+  --text-muted: #f1f5f9;
+  --border-light: #475569;
+}
+
+:root[data-theme="dark"] body {
+  background-color: var(--bg-page);
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .download-hero,
+:root[data-theme="dark"] .tutorial-section {
+  background-color: #2a2e35;
+  border-color: var(--border-light);
+}
+
+:root[data-theme="dark"] .download-hero h1,
+:root[data-theme="dark"] .tutorial-section h2,
+:root[data-theme="dark"] .descricao,
+:root[data-theme="dark"] .tutorial-passos {
+  color: #f8fafc;
+}
+
+:root[data-theme="dark"] .btn-download {
+  background-color: var(--accent-yellow);
+  color: var(--text-dark);
+}
+
+:root[data-theme="dark"] .btn-download:hover {
+  background-color: #ffd36b;
+}
+
+:root[data-theme="dark"] .hero-title {
+  color: var(--accent-yellow);
+}
+
+:root[data-theme="dark"] .sobre .hero-title,
+:root[data-theme="dark"] .sobre .hero-subtitle {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .hero-badge {
+  background-color: rgba(246, 192, 67, 0.15);
+  color: var(--accent-yellow);
+  border-color: var(--accent-yellow);
+}
+
+:root[data-theme="dark"] .cta-button {
+  background-color: var(--accent-yellow);
+  color: #0f172a;
+  box-shadow: 0 6px 18px rgba(246, 192, 67, 0.25);
+}
+
+:root[data-theme="dark"] .cta-button:hover {
+  background-color: #ffd36b;
+  box-shadow: 0 10px 24px rgba(246, 192, 67, 0.4);
+}
+
+:root[data-theme="dark"] .cta-button:focus-visible,
+:root[data-theme="dark"] a:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+:root[data-theme="dark"] .mascot-image {
+  border-radius: var(--radius-md);
+  filter: none;
+}
