@@ -8,6 +8,99 @@
   
 </head>
 <body>
+
+
+<div class="ayvu-acessibilidade">
+
+  <button
+    type="button"
+    id="botao-acessibilidade"
+    class="botao-acessibilidade"
+    aria-label="Abrir recursos de acessibilidade"
+    aria-expanded="false"
+    aria-controls="painel-acessibilidade"
+    title="Acessibilidade"
+  >
+    <img
+      src="assets/symbol.png"
+      alt=""
+      aria-hidden="true"
+      class="icone-botao-acessibilidade"
+    >
+  </button>
+
+  <section
+    id="painel-acessibilidade"
+    class="painel-acessibilidade"
+    aria-label="Ferramentas de acessibilidade"
+    aria-hidden="true"
+    hidden
+  >
+
+    <div class="acessibilidade-cabecalho">
+      <h2>Acessibilidade AYVU</h2>
+      <button type="button" id="fechar-acessibilidade" aria-label="Fechar painel">
+        &times;
+      </button>
+    </div>
+
+    <div class="recurso-acessibilidade">
+      <h3>🔊 Leitura de texto</h3>
+
+      <div class="botoes-leitura">
+        <button type="button" id="btnLerTextoSite">Ouvir</button>
+        <button type="button" id="btnPararTextoSite">Parar</button>
+      </div>
+
+      <label for="velocidadeFala">
+        Velocidade:
+        <output id="valorVelocidade">1.0x</output>
+      </label>
+
+      <input
+        type="range"
+        id="velocidadeFala"
+        min="0.5"
+        max="2"
+        step="0.1"
+        value="1"
+      >
+
+      <label for="vozGenero">Preferência de voz:</label>
+
+      <select id="vozGenero">
+        <option value="padrao">Padrão do sistema</option>
+        <option value="feminino">Feminina</option>
+        <option value="masculino">Masculina</option>
+      </select>
+    </div>
+
+    <div class="recurso-acessibilidade">
+      <h3>👁 Filtros de daltonismo</h3>
+
+      <label for="filtroDaltonismo">Selecione o filtro:</label>
+
+      <select id="filtroDaltonismo">
+        <option value="normal">Normal</option>
+        <option value="protanopia">Protanopia</option>
+        <option value="deuteranopia">Deuteranopia</option>
+        <option value="tritanopia">Tritanopia</option>
+      </select>
+    </div>
+
+    <p id="statusAcessibilidade" role="status" aria-live="polite"></p>
+
+    <button type="button" id="btnSalvarAcessibilidade">
+      Salvar preferências e fechar
+    </button>
+
+  </section>
+</div>
+
+<script src="acessibilidade.js" defer></script>
+
+<!--site-header--->
+
   <header class="site-header">
     <a href="index.html" class="brand">
       <img src="assets/logo.png" alt="Logo da extensão Ayvu" class="logo" />
@@ -16,7 +109,7 @@
     <nav class="nav-menu" aria-label="Navegação principal">
       <ul class="nav-list">
         <li class="nav-item">
-          <a href="AYVU_site/index.html" class="btn-voltar">Início</a>
+          <a href="index.html" class="btn-voltar">Início</a>
         </li>
         <li class="nav-item">
           <a href="#tutorial" class="nav-link">Tutorial</a>
@@ -39,14 +132,28 @@
       </a>
     </section>
 
-    <section id="tutorial" class="tutorial-section" aria-labelledby="titulo-tutorial">
-      <h2 id="titulo-tutorial">Como instalar e usar</h2>
-      <ol class="tutorial-passos">
-        <li>Baixe o pacote da extensão clicando no botão de download acima.</li>
-        <li>Abra a página de extensões do seu navegador e ative o modo de desenvolvedor, se necessário.</li>
-        <li>Carregue a pasta ou o arquivo da extensão Ayvu e fixe o ícone na barra superior.</li>
-      </ol>
-    </section>
+  </main>
+
+  <section class="tutorial-hero" id="tutorial" aria-labelledby="titulo-tutorial">
+    <div class="tutorial-container">
+      <div class="tutorial-conteudo">
+        <h2 id="titulo-tutorial">Como instalar e usar</h2>
+        <ol class="tutorial-passos">
+          <li>Baixe o pacote da extensão clicando no botão de download acima.</li>
+          <li>Abra a página de extensões do seu navegador e ative o modo de desenvolvedor, se necessário.</li>
+          <li>Carregue a pasta ou o arquivo da extensão Ayvu e fixe o ícone na barra superior.</li>
+        </ol>
+      </div>
+
+      <section class="tutorial-video-box" aria-label="Vídeo tutorial de instalação">
+        <div class="video-placeholder">
+          <span>Área reservada para o vídeo</span>
+        </div>
+      </section>
+    </div>
+  </section>
+    </div>
+  </section>
   </main>
 
   <!-- Script simples para toggle do menu mobile -->
