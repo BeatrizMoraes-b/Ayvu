@@ -118,7 +118,7 @@ body{
 
 @media (min-width: 1920px) {
     body {
-        background-color: #40ce33;
+        background-color: #335cce;
     }
 
     main {
@@ -127,9 +127,9 @@ body{
         align-content: center;
         display: flex;
         flex-direction: column;
-        margin-left: 100px;
-        margin-right: 900px;
-        margin-top: 150px;
+        margin-left: 500px;
+        margin-right: 500px;
+        margin-top: 90px;
         background-color: #feca4a;
         border-radius: 30px;
 
@@ -354,14 +354,15 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin: 150px 250px 0;
-    margin-top: 50px;
+    margin: 400px 400px 0;
+    margin-top: 30px;
     background-color: #feca4a;
     border-radius: 30px;
 }
 
     h1 {
         text-align: center;
+        font-size: medium;
         color: #335cce;
 
     }
@@ -377,12 +378,12 @@ label {
     font-size: large;
     color: rgb(2, 2, 41);
     text-align: center;
-    margin: 10px auto;
+    margin: 0px auto;
 }
 
 select {
     display: block;
-    margin: 10px auto;
+    margin: 2px auto ;
     border-radius: 10px;
     height: 32px;
     width: 150px;
@@ -392,7 +393,7 @@ select {
 }
 #btnSalvar {
     display: block;
-    margin: 20px auto;
+    margin: 5px auto 0px;
     height: 40px;
     width: 200px;
     border-radius: 10px;
@@ -413,16 +414,17 @@ fieldset legend {
 
 #ayvulito {
         border-radius: 300px;
-        height: 360px;
+        height: 220px;
         display: flex;
-        margin-top: -360px;
+        margin-top: -220px;
+        margin-left: 250px;
 
     }
 
 
 input[type="range"] {
     display: block;
-    margin: 10px auto;
+    margin: 0px auto;
 }
 
 } 
