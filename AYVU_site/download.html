@@ -122,39 +122,54 @@
   </header>
 
   <main class="main-content">
+     <img src="assets/smile.png" alt="smile" class="smile" />
     <section class="download-hero" aria-labelledby="titulo-download">
       <h1 id="titulo-download">Baixe a extensão Ayvu</h1>
       <p class="descricao">
         Instale a extensão Ayvu no seu navegador em poucos segundos e aproveite os recursos diariamente.
       </p>
-      <a href="assets/ayvu-extensao.zip" download="ayvu-extensao.zip" class="btn-download">
+      <a href="https://chromewebstore.google.com/" download="loja" class="btn-download">
         Baixar extensão
       </a>
     </section>
 
   </main>
 
-  <section class="tutorial-hero" id="tutorial" aria-labelledby="titulo-tutorial">
+ <section class="tutorial-hero" id="tutorial" aria-labelledby="titulo-tutorial">
     <div class="tutorial-container">
       <div class="tutorial-conteudo">
         <h2 id="titulo-tutorial">Como instalar e usar</h2>
         <ol class="tutorial-passos">
-          <li>Baixe o pacote da extensão clicando no botão de download acima.</li>
-          <li>Abra a página de extensões do seu navegador e ative o modo de desenvolvedor, se necessário.</li>
-          <li>Carregue a pasta ou o arquivo da extensão Ayvu e fixe o ícone na barra superior.</li>
+          <li>Clique no botão de download acima e seja direcionado para a Chrome Web Store.</li>
+          <li>Clique no ícone de lupa e pesquise por Ayvu.</li>
+          <li>Abra a página da extensão e clique em Usar no Chrome.</li>
+          <li>Acesse a barra de ferramentas e clique no ícone de quebra-cabeça.</li>
+          <li>Clique no ícone de alfinete para fixar a extensão Ayvu no seu navegador.</li>
         </ol>
       </div>
 
       <section class="tutorial-video-box" aria-label="Vídeo tutorial de instalação">
         <div class="video-placeholder">
-          <span>Área reservada para o vídeo</span>
+          <video controls width="100%" poster="assets/capa-video.png">
+            <source src="assets/video.mp4" type="video/mp4">
+            Seu navegador não suporta a reprodução de vídeos.
+          </video>
         </div>
       </section>
     </div>
   </section>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; 2026 Ayvu. Todos os direitos reservados.</p>
+      <ul class="footer-links">
+        <li><a href="#termos">Termos de Uso</a></li>
+        <li><a href="#privacidade">Privacidade</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
     </div>
-  </section>
-  </main>
+  </footer>
 
   <!-- Script simples para toggle do menu mobile -->
   <script>
@@ -167,6 +182,7 @@
       });
     }
   </script>
+
   <script>
     const root = document.documentElement;
     const botao = document.getElementById('toggle-tema');

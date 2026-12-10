@@ -17,6 +17,13 @@ body {
   line-height: 1.6;
   color: #1f2937;
   background-color: #f9fafb;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.main-content {
+  flex: 1;
 }
 
 .site-header {
@@ -218,35 +225,39 @@ body {
     margin: 0 0 36px;
   }
 }
-/* Section reservada para o vídeo */
+
+{
+  
+}
+
 .tutorial-video-box {
   width: 100%;
   aspect-ratio: 16 / 9;
-  border-radius: var(--radius-md);
+  border-radius: 16px;
   overflow: hidden;
+  align-self: center;
+  margin: 36px 0;
   background-color: #0b2678;
-  border: 2px solid rgba(246, 192, 67, 0.45);
+  border: 2px solid #f6c043;
 }
+
 
 .tutorial-video-box video,
 .tutorial-video-box iframe {
   width: 100%;
   height: 100%;
   display: block;
-  border: 0;
+  border: none;
+  border-radius: 16px;
+  object-fit: cover;
 }
+
 
 .video-placeholder {
   width: 100%;
   height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  text-align: center;
-  color: var(--accent-yellow);
-  font-weight: bold;
-  background-color: var(--accent-yellow);
+  overflow: hidden;
+  border-radius: 14px;
 }
 
 @media (max-width: 860px) {
@@ -357,6 +368,7 @@ body {
   filter: none;
 }
 
+:root[data-theme="dark"] .site-footer
 
 /*acessiblidade widget*/
 
@@ -677,3 +689,77 @@ body {
     width: min(270px, calc(100vw - 24px));
   }
 }
+
+.smile {
+  width: 64px; 
+  height: auto;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+
+.site-footer {
+  width: 100%;
+  background-color: #f6c043;
+  color: #0e2f94;
+  padding: 25px 0;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+.footer-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-copy {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.footer-links {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links li {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.footer-links a {
+  color: #0e2f94;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  color: #f6c043;
+}
+
+@media (max-width: 768px) {
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
