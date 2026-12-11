@@ -176,66 +176,27 @@ body {
   color: #ffffff;
 }
 
-:root[data-theme="dark"] .download-hero,
-:root[data-theme="dark"] .tutorial-section {
-  background-color: #2a2e35;
-  border-color: var(--border-light);
-}
-
-:root[data-theme="dark"] .download-hero h1,
-:root[data-theme="dark"] .tutorial-section h2,
-:root[data-theme="dark"] .descricao,
-:root[data-theme="dark"] .tutorial-passos {
+:root[data-theme="dark"] #Texto {
+  background-color: #1c2230;
   color: #f8fafc;
-}
-
-:root[data-theme="dark"] .btn-download {
-  background-color: var(--accent-yellow);
-  color: var(--text-dark);
-}
-
-:root[data-theme="dark"] .btn-download:hover {
-  background-color: #ffd36b;
-}
-
-:root[data-theme="dark"] .hero-title {
-  color: var(--accent-yellow);
-}
-
-:root[data-theme="dark"] .sobre .hero-title,
-:root[data-theme="dark"] .sobre .hero-subtitle {
-  color: #ffffff;
-}
-
-:root[data-theme="dark"] .hero-badge {
-  background-color: rgba(246, 192, 67, 0.15);
-  color: var(--accent-yellow);
   border-color: var(--accent-yellow);
 }
 
-:root[data-theme="dark"] .cta-button {
-  background-color: var(--accent-yellow);
-  color: #0f172a;
-  box-shadow: 0 6px 18px rgba(246, 192, 67, 0.25);
+:root[data-theme="dark"] #titulo {
+  color: var(--accent-yellow);
 }
 
-:root[data-theme="dark"] .cta-button:hover {
-  background-color: #ffd36b;
-  box-shadow: 0 10px 24px rgba(246, 192, 67, 0.4);
+:root[data-theme="dark"] #Texto p,
+:root[data-theme="dark"] #Texto li {
+  color: #f8fafc;
 }
 
-:root[data-theme="dark"] .cta-button:focus-visible,
-:root[data-theme="dark"] a:focus-visible {
-  outline: 3px solid #ffffff;
-  outline-offset: 3px;
+:root[data-theme="dark"] .site-header,
+:root[data-theme="dark"] .site-footer {
+  background-color: #091536;
 }
 
-:root[data-theme="dark"] .mascot-image {
-  border-radius: var(--radius-md);
-  filter: none;
-}
 
-:root[data-theme="dark"] .site-footer
 
 /*acessiblidade widget*/
 
@@ -567,8 +528,8 @@ body {
 
 .site-footer {
   width: 100%;
-  background-color: #f6c043;
-  color: #0e2f94;
+  background-color: #123db8;
+  color: #ffffff;
   padding: 25px 0;
   margin-top: auto;
   flex-shrink: 0;
@@ -607,14 +568,14 @@ body {
 }
 
 .footer-links a {
-  color: #0e2f94;
+  color: #ffffff;
   text-decoration: none;
   font-size: 0.9rem;
 }
 
 .footer-links a:hover {
   text-decoration: underline;
-  color: #f6c043;
+  color: #ffffff;
 }
 
 @media (max-width: 768px) {
