@@ -177,6 +177,40 @@
       </ul>
     </div>
   </footer>
+    <script>
+    const mobileToggle = document.getElementById('mobile-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    if (mobileToggle && navLinks) {
+      mobileToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('show');
+      });
+    }
+  </script>
+
+  <script>
+    const root = document.documentElement;
+    const botao = document.getElementById('toggle-tema');
+
+    const salvo = localStorage.getItem('tema');
+    const sistemaEscuro = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = salvo || (sistemaEscuro ? 'dark' : 'light');
+
+    function atualizarBotao() {
+      if (!botao) return;
+      botao.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
+    }
+    atualizarBotao();
+
+    if (botao) {
+      botao.addEventListener('click', () => {
+        const novo = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = novo;
+        localStorage.setItem('tema', novo);
+        atualizarBotao();
+      });
+    }
+  </script>
 
 
  
