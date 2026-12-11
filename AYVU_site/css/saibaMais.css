@@ -96,12 +96,6 @@ body {
 }
 
 
-@media (max-width: 860px) {
- 
-
-{
-  
-}
 
 .tutorial-video-box {
   width: 100%;
@@ -634,5 +628,33 @@ body {
     flex-wrap: wrap;
     justify-content: center;
   }
+
 }
 
+#Texto {
+    align-items: center;
+    border-radius: 20px;
+    border-style: dashed;
+    margin: 90px 300px 90px ;
+    background-color: #0055ff25;
+    padding: 60px 50px 60px;
+}
+
+#titulo {
+ 
+    text-align: center;
+    padding: 10px 5px 10px;
+}
+#Texto p {
+  margin-bottom: 16px;
+  text-indent: 2rem; 
+  margin-bottom: 16px;
+}
+
+#Texto .lista-objetivos {
+  margin: 12px 0 20px 24px;
+}
+
+#Texto .lista-objetivos li {
+  margin-bottom: 8px;
+}
